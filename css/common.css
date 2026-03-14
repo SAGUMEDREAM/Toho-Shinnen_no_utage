@@ -10,6 +10,15 @@
 /*noinspection CssUnknownTarget*/
 @font-face {
     font-family: 'HarmonyOS_Sans_SC_Light';
+    src: url('/fonts/HarmonyOS_Sans_SC_Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*noinspection CssUnknownTarget*/
+@font-face {
+    font-family: 'HarmonyOS_Sans_SC_Light_TTF';
     src: url('/fonts/HarmonyOS_Sans_SC_Light.ttf') format('truetype');
     font-weight: 300;
     font-style: normal;
@@ -38,7 +47,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "HarmonyOS_Sans_SC_Light", "HarmonyOS Sans", "Yuyuko", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family: "HarmonyOS_Sans_SC_Light", "HarmonyOS_Sans_SC_Light_TTF", "HarmonyOS Sans", "Yuyuko", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 p {
